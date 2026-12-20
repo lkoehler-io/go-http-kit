@@ -1,0 +1,5 @@
+# local ignores - lkoehler-io
+.idea/
+.env.local
+bin/
+*.test
